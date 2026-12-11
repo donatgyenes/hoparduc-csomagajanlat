@@ -16,7 +16,7 @@
      PICTURE: three-summit overview cards + the live 8848 altimeter in the Everest25 chapter
      COLOUR/TYPE: paper, deep ink chapter bands, signal orange; Fraunces + Inter + JetBrains Mono
      LAYOUT: 920px column, sticky chapter nav, chapters open on full-width dark bands */
-  :root{--paper:#EDEFF0;--paper-2:#E4E8EA;--ink:#14181B;--deep:#0B1115;--signal:#EF5320;--signal-deep:#C8410F;--steel:#697B88;--muted:#46535B;--ice:#D2DBDF;--ice-soft:#DEE5E8;--hp-1:#F4976C;--hp-2:#B4DFE5;--hp-3:#2F3C6C;--hp-4:#FBE8A6;--maxw:920px}
+  :root{--paper:#FFFBF1;--paper-2:#FCF1D0;--ink:#1F2850;--deep:#2F3C6C;--signal:#B84E26;--signal-deep:#9C3F1C;--steel:#5E6890;--muted:#4A5378;--ice:#CDE6EC;--ice-soft:#E2F1F4;--hp-1:#F4976C;--hp-2:#B4DFE5;--hp-3:#2F3C6C;--hp-4:#FBE8A6;--maxw:920px}
   *{box-sizing:border-box;min-width:0}
   html{scroll-behavior:smooth;scroll-padding-top:110px}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:"Inter",system-ui,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
@@ -30,6 +30,7 @@
   .sec-head .num{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--signal);font-weight:700;letter-spacing:.1em}
   .sec-head h2{font-size:clamp(27px,3.6vw,38px)}
   .lead-p{font-size:19px;color:var(--muted);max-width:37em}
+  .dark,.chap-open,.total,.sumbar,.alti{--signal:#F4976C;--signal-deep:#F7AD8B}
   .divider{height:1px;background:var(--ice);border:0;margin:0}
   .note{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--steel);line-height:1.7;margin-top:18px}
   .note span{color:var(--signal)}
@@ -41,7 +42,7 @@
 <body>
 
 <style>
-  .topbar{border-bottom:1px solid var(--ice);background:rgba(237,239,240,.92);backdrop-filter:blur(8px);position:sticky;top:0;z-index:20}
+  .topbar{border-bottom:1px solid var(--ice);background:rgba(255,251,241,.92);backdrop-filter:blur(8px);position:sticky;top:0;z-index:20}
   .topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
   .brand{font-family:"Fraunces",serif;font-weight:600;font-size:18px}
   .brand small{font-family:"JetBrains Mono",monospace;font-weight:400;font-size:10.5px;letter-spacing:.14em;color:var(--steel);text-transform:uppercase;display:block;margin-top:-2px}
@@ -80,7 +81,7 @@
   .meta b{display:block;color:var(--ink);font-weight:500;font-size:13.5px;margin-top:3px}
   .peaks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--ice);border:1px solid var(--ice);border-radius:4px;overflow:hidden;margin-top:44px}
   .pk{background:#fff;padding:22px 22px 20px;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:background .2s}
-  .pk:hover{background:#F7F9FA}
+  .pk:hover{background:#FFFDF6}
   .pk .alt{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
   .pk h3{font-size:22px;margin:8px 0 8px}
   .pk p{font-size:14.5px;color:var(--muted);margin:0 0 16px;flex:1}
@@ -88,8 +89,8 @@
   .pk .row2 b{color:var(--signal)}
   .pk svg{display:block;width:100%;height:46px;margin-bottom:6px}
   .sumbar{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:var(--deep);color:#fff;border-radius:0 0 4px 4px;padding:20px 22px;margin-top:-1px}
-  .sumbar .l{font-family:"JetBrains Mono",monospace;font-size:12px;color:#8b99a3;letter-spacing:.08em}
-  .sumbar .l s{color:#8b99a3;margin-left:6px}
+  .sumbar .l{font-family:"JetBrains Mono",monospace;font-size:12px;color:#B4C0DE;letter-spacing:.08em}
+  .sumbar .l s{color:#B4C0DE;margin-left:6px}
   .sumbar .r{font-family:"Fraunces",serif;font-size:clamp(26px,3.6vw,34px);font-weight:600;white-space:nowrap}
   .sumbar .r{white-space:normal}
   .sumbar .r small{display:block;font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--signal);font-weight:400;letter-spacing:.06em;margin-top:4px}
@@ -109,21 +110,21 @@
 
     <div class="peaks">
       <a class="pk" href="#everest25">
-        <svg viewBox="0 0 200 46" aria-hidden="true"><path d="M0 46 L70 14 L92 24 L120 2 L200 46Z" fill="#14181B"/><path d="M120 2 L108 18 L120 13 L128 20Z" fill="#fff"/><circle cx="120" cy="2" r="2.5" fill="#EF5320"/></svg>
+        <svg viewBox="0 0 200 46" aria-hidden="true"><path d="M0 46 L70 14 L92 24 L120 2 L200 46Z" fill="#2F3C6C"/><path d="M120 2 L108 18 L120 13 L128 20Z" fill="#fff"/><circle cx="120" cy="2" r="2.5" fill="#F4976C"/></svg>
         <div class="alt">1. csúcs &middot; jan. 27.</div>
         <h3>Everest25 honlap</h3>
         <p>Önálló honlap a rendezvénysorozatnak, középpontjában a közös kihívással: 8848 mászó, élő magasságmérővel.</p>
         <div class="row2"><span>Önállóan</span><b>551&nbsp;400&nbsp;Ft</b></div>
       </a>
       <a class="pk" href="#hoparduc">
-        <svg viewBox="0 0 200 46" aria-hidden="true"><path d="M0 46 L60 20 L95 8 L140 26 L200 46Z" fill="#1E2A5E"/><path d="M95 8 L86 18 L96 14 L104 19Z" fill="#fff"/><circle cx="95" cy="8" r="2.5" fill="#EF5320"/></svg>
+        <svg viewBox="0 0 200 46" aria-hidden="true"><path d="M0 46 L60 20 L95 8 L140 26 L200 46Z" fill="#F4976C"/><path d="M95 8 L86 18 L96 14 L104 19Z" fill="#fff"/><circle cx="95" cy="8" r="2.5" fill="#F4976C"/></svg>
         <div class="alt">2. csúcs &middot; ápr. 15.</div>
         <h3>Hópárduc újraépítés</h3>
         <p>Új szerkezet és új szövegek a jól ismert arculaton. Szülő, pedagógus vagy leendő edző: mindenki másodpercek alatt megtalálja a neki szóló programot.</p>
         <div class="row2"><span>Önállóan</span><b>852&nbsp;700&nbsp;Ft</b></div>
       </a>
       <a class="pk" href="#hilda">
-        <svg viewBox="0 0 200 46" aria-hidden="true"><path d="M0 46 L50 28 L110 10 L150 22 L200 46Z" fill="#46535B"/><path d="M110 10 L101 19 L111 16 L118 21Z" fill="#fff"/><circle cx="110" cy="10" r="2.5" fill="#EF5320"/></svg>
+        <svg viewBox="0 0 200 46" aria-hidden="true"><path d="M0 46 L50 28 L110 10 L150 22 L200 46Z" fill="#6FA9B6"/><path d="M110 10 L101 19 L111 16 L118 21Z" fill="#fff"/><circle cx="110" cy="10" r="2.5" fill="#F4976C"/></svg>
         <div class="alt">3. csúcs &middot; ápr. 15.</div>
         <h3>sterczerhilda.hu</h3>
         <p>„Nem motivációs előadó. Megküzdési szakértő.” Új arculat és olyan oldal, amely elsősorban a cégekhez és a vezetőkhöz szól.</p>
@@ -160,18 +161,18 @@
 </section>
 
 <style>
-  .dark{background:var(--deep);color:#E7ECEE;border-radius:6px;padding:48px 44px;position:relative;overflow:hidden}
-  .dark .eyebrow{color:#7C8C97}
-  .dark p{color:#B9C4CA} .dark p:last-child{margin-bottom:0}
+  .dark{background:var(--deep);color:#F3F0E6;border-radius:6px;padding:48px 44px;position:relative;overflow:hidden}
+  .dark .eyebrow{color:#B4C0DE}
+  .dark p{color:#D3DAEE} .dark p:last-child{margin-bottom:0}
   .dark strong{color:#fff}
   .dark .big{font-family:"Fraunces",serif;font-size:clamp(24px,3.4vw,34px);font-weight:500;color:#fff;line-height:1.18;margin:14px 0 .6em}
   .dark .big .em{font-style:italic;color:var(--signal)}
-  .glow{position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(239,83,32,.28),transparent 68%);right:-90px;top:-120px;pointer-events:none}
+  .glow{position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(244,151,108,.32),transparent 68%);right:-90px;top:-120px;pointer-events:none}
   .flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px;position:relative}
-  .flow .st{background:#111A20;border:1px solid #22313A;border-radius:4px;padding:18px 18px 16px}
+  .flow .st{background:#26315A;border:1px solid #4A5785;border-radius:4px;padding:18px 18px 16px}
   .flow .st .k{display:block;margin-bottom:6px}
   .flow .st b{display:block;font-family:"Fraunces",serif;font-size:19px;font-weight:500;color:#fff;margin-bottom:4px}
-  .flow .st span{font-size:14px;color:#B9C4CA;line-height:1.5;display:block}
+  .flow .st span{font-size:14px;color:#D3DAEE;line-height:1.5;display:block}
   @media (max-width:640px){.dark{padding:30px 22px}.flow{grid-template-columns:1fr}}
 </style>
 <section style="padding-top:20px">
@@ -193,18 +194,18 @@
 <!-- ============ CHAPTER 1: EVEREST25 ============ -->
 <style>
   .chap-open{background:var(--deep);color:#fff;padding:72px 0 64px;margin-top:40px;position:relative;overflow:hidden}
-  .chap-open .eyebrow{color:#8b99a3;margin-bottom:20px}
+  .chap-open .eyebrow{color:#B4C0DE;margin-bottom:20px}
   .chap-open h2{font-size:clamp(32px,5.2vw,54px);text-wrap:balance;max-width:16em}
   .chap-open h2 .em{font-style:italic;color:var(--signal)}
-  .chap-open .lede{font-size:clamp(17px,2.2vw,20px);color:#B9C4CA;max-width:36em;margin-top:22px}
+  .chap-open .lede{font-size:clamp(17px,2.2vw,20px);color:#D3DAEE;max-width:36em;margin-top:22px}
   .chap-open .glow{right:-120px;top:-160px}
-  .statstrip{display:flex;flex-wrap:wrap;margin-top:36px;border:1px solid #22313A;border-radius:3px;overflow:hidden}
-  .statstrip .s{flex:1 1 150px;padding:16px 20px;border-right:1px solid #22313A}
+  .statstrip{display:flex;flex-wrap:wrap;margin-top:36px;border:1px solid #4A5785;border-radius:3px;overflow:hidden}
+  .statstrip .s{flex:1 1 150px;padding:16px 20px;border-right:1px solid #4A5785}
   .statstrip .s:last-child{border-right:0}
   .statstrip .n{font-family:"Fraunces",serif;font-size:26px;font-weight:600;line-height:1;color:#fff}
-  .statstrip .l{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#8b99a3;margin-top:8px}
+  .statstrip .l{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#B4C0DE;margin-top:8px}
   .statstrip .hot .n{color:var(--signal)}
-  @media (max-width:640px){.statstrip .s{border-right:0;border-bottom:1px solid #22313A}}
+  @media (max-width:640px){.statstrip .s{border-right:0;border-bottom:1px solid #4A5785}}
 </style>
 <div class="chap-open" id="everest25">
   <div class="glow"></div>
@@ -222,21 +223,21 @@
 </div>
 
 <style>
-  .alti{position:relative;margin-top:30px;background:#0F181E;border:1px solid #22313A;border-radius:6px;padding:26px 26px 22px}
+  .alti{position:relative;margin-top:30px;background:#26315A;border:1px solid #4A5785;border-radius:6px;padding:26px 26px 22px}
   .alti .top{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:10px}
   .alti .val{font-family:"Fraunces",serif;font-size:clamp(40px,7vw,64px);font-weight:600;color:#fff;line-height:1}
-  .alti .val small{font-family:"JetBrains Mono",monospace;font-size:13px;color:#8b99a3;font-weight:400;margin-left:8px}
-  .alti .next{font-family:"JetBrains Mono",monospace;font-size:12px;color:#B9C4CA}
+  .alti .val small{font-family:"JetBrains Mono",monospace;font-size:13px;color:#B4C0DE;font-weight:400;margin-left:8px}
+  .alti .next{font-family:"JetBrains Mono",monospace;font-size:12px;color:#D3DAEE}
   .alti .next b{color:var(--signal)}
-  .track{position:relative;height:12px;background:#1C2A33;border-radius:6px;margin:44px 0 46px}
-  .fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:6px;background:linear-gradient(90deg,#C8410F,#EF5320);transition:width 2.2s cubic-bezier(.2,.7,.2,1)}
-  .mk{position:absolute;top:-6px;width:2px;height:24px;background:#3A4C57}
-  .mk.on{background:var(--signal)}
-  .mk span{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:"JetBrains Mono",monospace;font-size:10.5px;color:#8b99a3;line-height:1.25;text-align:center}
+  .track{position:relative;height:12px;background:#3A477A;border-radius:6px;margin:44px 0 46px}
+  .fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:6px;background:linear-gradient(90deg,#F4976C,#FBE8A6);transition:width 2.2s cubic-bezier(.2,.7,.2,1)}
+  .mk{position:absolute;top:-6px;width:2px;height:24px;background:#5A679A}
+  .mk.on{background:var(--hp-1)}
+  .mk span{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:"JetBrains Mono",monospace;font-size:10.5px;color:#B4C0DE;line-height:1.25;text-align:center}
   .mk.up span{bottom:28px}.mk.dn span{top:28px}
   .mk.on span{color:#fff}
   .mk:last-child span{left:auto;right:0;transform:none;text-align:right}
-  .alti .demo{font-family:"JetBrains Mono",monospace;font-size:10.5px;color:#6b7a84;letter-spacing:.08em}
+  .alti .demo{font-family:"JetBrains Mono",monospace;font-size:10.5px;color:#9AA6CC;letter-spacing:.08em}
   @media (max-width:640px){.alti{padding:20px 16px}.mk span{font-size:9.5px}}
 </style>
 <section>
@@ -275,7 +276,7 @@
   .grid .cell{background:#fff;padding:24px 26px}
   .grid .cell h3{font-size:18px;margin:8px 0 6px}
   .grid .cell p{font-size:14.5px;color:var(--muted);margin:0}
-  .feature{background:#fff;border:1px solid var(--ice);border-left:4px solid var(--signal);border-radius:4px;padding:30px 32px;margin:30px 0 0}
+  .feature{background:#fff;border:1px solid var(--ice);border-left:4px solid var(--hp-1);border-radius:4px;padding:30px 32px;margin:30px 0 0}
   .feature h3{font-size:22px;margin:8px 0 10px}
   .feature p{margin:0;color:var(--muted)}
   @media (max-width:760px){.map{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -386,13 +387,13 @@
 <style>
   .kc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
   .kc .box{background:#fff;border:1px solid var(--ice);border-radius:4px;padding:26px 28px}
-  .kc .box.change{border-left:4px solid var(--signal)}
+  .kc .box.change{border-left:4px solid var(--hp-1)}
   .kc .box h3{font-size:20px;margin:8px 0 14px}
   .kc ul{list-style:none;margin:0;padding:0}
   .kc li{position:relative;padding:0 0 10px 22px;font-size:15px;color:var(--muted)}
   .kc li:last-child{padding-bottom:0}
   .kc li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--steel)}
-  .kc .change li::before{background:var(--signal)}
+  .kc .change li::before{background:var(--hp-1)}
   .kc li strong{color:var(--ink)}
   .swatches{display:flex;gap:8px;margin-top:16px;align-items:center;flex-wrap:wrap}
   .swatches span{width:26px;height:26px;border-radius:50%;display:inline-block;border:2px solid #fff;box-shadow:0 0 0 1px var(--ice)}
@@ -517,8 +518,8 @@
 </div>
 
 <style>
-  .dark .q{margin:22px 0;padding:4px 0 4px 22px;border-left:3px solid var(--signal);font-family:"Fraunces",serif;font-style:italic;font-size:clamp(18px,2.3vw,21px);line-height:1.45;color:#fff}
-  .dark .q cite{display:block;margin-top:10px;font-family:"JetBrains Mono",monospace;font-style:normal;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#7C8C97}
+  .dark .q{margin:22px 0;padding:4px 0 4px 22px;border-left:3px solid var(--hp-1);font-family:"Fraunces",serif;font-style:italic;font-size:clamp(18px,2.3vw,21px);line-height:1.45;color:#fff}
+  .dark .q cite{display:block;margin-top:10px;font-family:"JetBrains Mono",monospace;font-style:normal;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#B4C0DE}
 </style>
 <section>
   <div class="wrap">
@@ -637,11 +638,11 @@
 
 <style>
   .route{position:relative;padding-left:46px;margin-top:38px}
-  .route::before{content:"";position:absolute;left:13px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--signal),var(--ice))}
+  .route::before{content:"";position:absolute;left:13px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--hp-1),var(--ice))}
   .stop{position:relative;padding:0 0 30px}
   .stop:last-child{padding-bottom:0}
-  .stop::before{content:"";position:absolute;left:-39px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--signal);box-shadow:0 0 0 4px var(--paper)}
-  .stop.summit::before{background:var(--signal)}
+  .stop::before{content:"";position:absolute;left:-39px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--hp-1);box-shadow:0 0 0 4px var(--paper)}
+  .stop.summit::before{background:var(--hp-1)}
   .stop .wp{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--steel)}
   .stop h3{font-size:21px;margin:4px 0 8px}
   .stop p{color:var(--muted);margin-bottom:0}
@@ -664,7 +665,7 @@
 
 <style>
   .total{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px;background:var(--deep);color:#fff}
-  .total .lbl{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#8b99a3}
+  .total .lbl{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#B4C0DE}
   .total .lbl b{display:block;font-family:"Fraunces",serif;font-size:20px;color:#fff;letter-spacing:0;margin-top:4px;text-transform:none}
   .total .price{font-family:"Fraunces",serif;font-size:clamp(30px,4.4vw,42px);font-weight:600;text-align:right;white-space:nowrap}
   .total .price small{display:block;font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--signal);letter-spacing:.08em;margin-top:4px;white-space:normal}
@@ -725,12 +726,14 @@
     </div>
     <div class="note"><span>Alanyi adómentes vagyok, ezért erre az árra nem jön ÁFA.</span> Mivel egy alapítvány az ÁFA-t jellemzően nem tudja visszaigényelni, egy ÁFA-köteles szolgáltatónál ugyanebből az összegből csak kb. 1,5 millió forint értékű munka jönne ki. Minden részlet egy elkészült, működő eredményhez kötődik, a költség pedig öt hónapra oszlik el. Ha egy indulás azért csúszik, mert a hozzá szükséges anyagok késve érkeznek, a részlet az eredeti időpontban esedékes.</div>
 
+    <div class="feature" style="margin-top:28px"><div class="k">Rugalmas választás</div><h3>Nem kell mindent egyszerre</h3><p>Ha most nem a teljes csomag a legjobb megoldás, bármelyik oldal önállóan is megrendelhető, a fejezetekben szereplő önálló áron: az Everest25 551&nbsp;400&nbsp;Ft, a Hópárduc 852&nbsp;700&nbsp;Ft, a sterczerhilda.hu 571&nbsp;800&nbsp;Ft. Ilyenkor a csomaghoz kötött ajándékok és a közös workshop nem járnak, a garancia és az ütemezés viszont ugyanúgy érvényes, a részleteket pedig az adott oldal mérföldköveihez igazítjuk. Ha két oldallal indulnátok, arra szívesen adok külön árat. <strong>A cél az, hogy együtt megtaláljuk a mindenkinek legjobb megoldást.</strong></p></div>
+
   </div>
 </section>
 
 <style>
   .roi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px;position:relative}
-  .roi .r{border-top:2px solid var(--signal);padding-top:14px}
+  .roi .r{border-top:2px solid var(--hp-1);padding-top:14px}
   .roi .r .k{display:block;margin-bottom:6px}
   .roi .r p{font-size:15px;margin:0}
   @media (max-width:640px){.roi{grid-template-columns:1fr}}
@@ -783,12 +786,12 @@
 <hr class="divider">
 
 <style>
-  .panel{background:#fff;border:1px solid var(--ice);border-left:4px solid var(--signal);border-radius:4px;padding:28px 32px;margin-top:20px}
+  .panel{background:#fff;border:1px solid var(--ice);border-left:4px solid var(--hp-1);border-radius:4px;padding:28px 32px;margin-top:20px}
   .panel .k{margin-bottom:16px;display:block}
   .checks{list-style:none;margin:0;padding:0}
   .checks li{position:relative;padding:0 0 12px 24px;color:var(--muted);font-size:15.5px}
   .checks li:last-child{padding-bottom:0}
-  .checks li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;background:var(--signal);border-radius:50%}
+  .checks li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;background:var(--hp-1);border-radius:50%}
   .checks li strong{color:var(--ink)}
   @media (max-width:640px){.panel{padding:22px 20px}}
 </style>
@@ -882,8 +885,8 @@
   .steps li::before{content:counter(st);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-family:"JetBrains Mono",monospace;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
   .steps li b{font-weight:600}
   .cta{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:28px}
-  .btn{display:inline-block;background:var(--signal);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:15px 28px;border-radius:4px;transition:background .2s,transform .2s}
-  .btn:hover{background:var(--signal-deep);transform:translateY(-1px)}
+  .btn{display:inline-block;background:var(--hp-1);color:var(--hp-3);text-decoration:none;font-weight:600;font-size:15px;padding:15px 28px;border-radius:4px;transition:background .2s,transform .2s}
+  .btn:hover{background:#F7AD8B;transform:translateY(-1px)}
   .contact{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--muted)}
   .contact a{color:var(--ink)}
   footer{border-top:1px solid var(--ice);padding:36px 0 60px;margin-top:30px}
@@ -895,7 +898,7 @@
   <div class="wrap">
     <div class="sec-head"><span class="num">F</span><h2>Következő lépések</h2></div>
     <ol class="steps">
-      <li><b>Egy rövid igen.</b> Elég egy válasz e-mail: „Mehet a csomag.” Ha előtte bármit át szeretnétek beszélni, szívesen leülök veletek.</li>
+      <li><b>Egy rövid igen.</b> Elég egy válasz e-mail: „Mehet a csomag.” Ha előtte bármit át szeretnétek beszélni, szívesen leülök veletek. Ha egyelőre csak egy oldallal indulnátok, azt is nyugodtan írjátok meg.</li>
       <li><b>Szerződés.</b> Az elfogadás után küldök egy átlátható szolgáltatói szerződést a keretekkel, a részletekkel és az ütemezéssel. Mivel a nevezők adatai a honlapon keresztül érkeznek, adatkezelési pontot is beleteszünk.</li>
       <li><b>Indulás.</b> Az Everest25-öt egy 30 perces online megbeszéléssel kezdjük Ágotával. A Hópárduc és a te oldalad közös workshopját december közepe és január eleje között tartjuk, amint elkészül a tervezőfüzet.</li>
     </ol>
